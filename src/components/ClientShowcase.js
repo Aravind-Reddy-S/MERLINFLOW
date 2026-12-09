@@ -15,7 +15,8 @@ import {
   Users, 
   X, 
   Sparkles,
-  ArrowRight
+  ArrowRight,
+  Navigation
 } from "lucide-react";
 import Link from "next/link";
 
@@ -28,6 +29,7 @@ export default function ClientShowcase() {
     { id: "ecommerce", label: "SaaS & E-Commerce", icon: ShoppingBag },
     { id: "enterprise", label: "Real Estate CRM Models", icon: Briefcase },
     { id: "real-estate", label: "Performance Marketing & PropTech", icon: Building2 },
+    { id: "travel", label: "Travel & Mobility", icon: Navigation },
   ];
 
   const projects = [
@@ -114,8 +116,8 @@ export default function ClientShowcase() {
       title: "HimasTech - Performance Marketing, Training Academy & Enterprise PropTech",
       client: "HimasTech (Synergy with MerlinFlow)",
       logo: "/images/logos/himastech.png",
-      liveUrl: "https://himastech.com",
-      displayUrl: "himastech.com",
+      liveUrl: "https://himastechdigi.com",
+      displayUrl: "himastechdigi.com",
       location: "India & Global",
       category: "real-estate",
       categoryLabel: "Marketing & PropTech",
@@ -133,6 +135,32 @@ export default function ClientShowcase() {
         "AI-driven Generative Engine Optimization (GEO) for modern conversational search",
         "Structured curriculum academy with batch management, assignments & certificates",
         "Direct CRM sync routing warm buyer inquiries into MerlinFlow PropTech pipelines"
+      ]
+    },
+    {
+      id: "yadadri-tours-and-travels",
+      title: "Yadadri Tours & Travels - Cab Fleet, Airport Transfers & Pilgrimage Tour Platform",
+      client: "Yadadri Tours & Travels",
+      badgeText: "YT",
+      themeColor: "#0ea5e9",
+      liveUrl: "https://yadadritoursandtravels.com",
+      displayUrl: "yadadritoursandtravels.com",
+      location: "Hyderabad & Telangana",
+      category: "travel",
+      categoryLabel: "Travel & Mobility",
+      badge: "Cab & Tour Booking",
+      featured: true,
+      summary: "Digital cab reservation and pilgrimage tour booking platform serving Hyderabad, Yadagirigutta, and pan-India routes with 24/7 RGIA airport transfers, outstation trips, and multi-tier fleet packages.",
+      metrics: [
+        { label: "Airport & Cab Dispatch", value: "24/7" },
+        { label: "Sedan to Tempo Traveller", value: "4 Fleet Tiers" },
+        { label: "Pilgrimage & Holiday", value: "Pan-India" }
+      ],
+      techStack: ["Next.js Architecture", "Cab & Tour Booking Engine", "WhatsApp Instant Quotes", "Tariff & Fleet Matrix", "Route Inquiry Flows"],
+      keyFeatures: [
+        "24/7 RGIA Shamshabad airport transfer, local hourly rental & outstation cab booking",
+        "Structured fleet catalog covering Sedans, Ertiga MUVs, Innova Crysta & Tempo Travellers",
+        "Dedicated pilgrimage & holiday tour packages with instant WhatsApp quote routing"
       ]
     }
   ];
@@ -242,11 +270,15 @@ export default function ClientShowcase() {
               <div key={project.id} className="deployment-card">
                 <div className="card-top-row">
                   <div className="card-logo-tag-group">
-                    {project.logo && (
+                    {project.logo ? (
                       <div className="card-brand-thumb">
                         <img src={project.logo} alt={`${project.client} logo`} className="card-brand-thumb-img" />
                       </div>
-                    )}
+                    ) : project.badgeText ? (
+                      <div className="card-brand-thumb card-brand-monogram" style={{ color: project.themeColor || "#0284c7", borderColor: project.themeColor || "#0284c7" }}>
+                        {project.badgeText}
+                      </div>
+                    ) : null}
                     <span className="category-tag">{project.categoryLabel}</span>
                   </div>
                   <span className="badge-tag">{project.badge}</span>
@@ -512,6 +544,13 @@ export default function ClientShowcase() {
           height: 100%;
           object-fit: contain;
           display: block;
+        }
+
+        .card-brand-monogram {
+          font-size: 0.72rem;
+          font-weight: 800;
+          letter-spacing: 0.4px;
+          background: #f0f9ff;
         }
 
         .category-tag {

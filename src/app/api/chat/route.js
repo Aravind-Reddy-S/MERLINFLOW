@@ -15,7 +15,8 @@ Your mission is to provide ultra-accurate, highly specific, articulate, and acti
   1. Nest Infra Developers (crm.nestinfradevelopers.in) - Real Estate CRM
   2. Kalaakshi (www.kalaakshi.com) - Multi-channel retail & ERP
   3. OneClickBiz - Multi-GST Accounting & Enterprise Sales CRM
-  4. HimasTech - Industrial inventory tracking & Biometric HRMS
+  4. HimasTech (himastechdigi.com) - Performance Marketing, GEO & Enterprise PropTech
+  5. Yadadri Tours & Travels (yadadritoursandtravels.com) - Cab Fleet, Airport Transfers & Tour Booking Platform
 - Payment Gateway Integration: Cashfree Payments (Instant dynamic UPI QR, Cards, NetBanking, Automated reconciliation).
 
 ### 6 CORE VERTICAL SAAS PRODUCTS & MODULES:
@@ -174,7 +175,7 @@ A cloud-native operating system for manufacturers, distributors, and multi-branc
 - **📦 Procurement & 3-Way PO Matching**: RFQ vendor comparison matrices and automated inventory reconciliation.
 - **👥 Biometric HRMS & Payroll**: Biometric fingerprint/facial sync, automated PF/ESI/TDS tax deductions, and 1-click pay slips.
 - **⚙️ Visual Workflow Builder**: Low-code automation triggers for custom approvals.
-- **🌟 Live Clients**: OneClickBiz, HimasTech, and [Kalaakshi](https://www.kalaakshi.com).
+- **🌟 Live Clients**: OneClickBiz, [HimasTech](https://himastechdigi.com), [Kalaakshi](https://www.kalaakshi.com), and [Yadadri Tours & Travels](https://yadadritoursandtravels.com).
 
 **💰 Pricing:**
 - **Growth ERP**: ₹4,999 / mo
@@ -314,7 +315,7 @@ Here are our monthly subscription plans across all core platforms:
   }
 
   // 10. Clients / Testimonials
-  if (query.includes('client') || query.includes('customer') || query.includes('review') || query.includes('portfolio') || query.includes('case study')) {
+  if (query.includes('client') || query.includes('customer') || query.includes('review') || query.includes('portfolio') || query.includes('case study') || query.includes('yadadri') || query.includes('himastechdigi')) {
     return {
       content: `### 🌟 Our Proven Enterprise Deployments
 
@@ -322,8 +323,9 @@ MerlinFlow powers mission-critical operations for industry leaders:
 
 1. **🏢 Nest Infra Developers**: Enterprise PropTech CRM managing 3D inventory, RERA billing & 500+ unit allocations ([crm.nestinfradevelopers.in](https://crm.nestinfradevelopers.in)).
 2. **🎨 Kalaakshi**: Unified cloud retail & multi-channel commerce ([www.kalaakshi.com](https://www.kalaakshi.com)).
-3. **💼 OneClickBiz**: Enterprise multi-GST accounting & deals pipeline.
-4. **⚙️ HimasTech**: Industrial inventory tracking & biometric HRMS.`,
+3. **💼 OneClickBiz**: Enterprise multi-GST accounting & deals pipeline ([oneclickbiz.in](https://oneclickbiz.in)).
+4. **⚙️ HimasTech**: Performance marketing, GEO search optimization & enterprise PropTech ([himastechdigi.com](https://himastechdigi.com)).
+5. **🚕 Yadadri Tours & Travels**: Cab rentals, 24/7 airport transfers & pilgrimage tour bookings ([yadadritoursandtravels.com](https://yadadritoursandtravels.com)).`,
       suggestions: [
         "🏢 Tell me more about Nest Infra Developers CRM",
         "🎨 How does Kalaakshi use MerlinFlow?",

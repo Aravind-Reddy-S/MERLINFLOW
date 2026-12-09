@@ -814,7 +814,7 @@ export default function RealEstateView() {
               </div>
               <h3 className="p-dep-title">HimasTech — Performance Marketing & Enterprise PropTech Synergy</h3>
               <div className="p-dep-meta">
-                <strong>HimasTech</strong> • <span className="p-domain">himastech.com</span> • India & Global
+                <strong>HimasTech</strong> • <span className="p-domain">himastechdigi.com</span> • India & Global
               </div>
               <p className="p-dep-desc">
                 Generative AI Search Optimization (GEO) architecture, algorithmic media buying funnels, digital training academy, and seamless synergy with MerlinFlow Enterprise Software.
@@ -834,12 +834,12 @@ export default function RealEstateView() {
                 </div>
               </div>
               <a 
-                href="https://himastech.com" 
+                href="https://himastechdigi.com" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="p-dep-btn"
               >
-                <span>Visit Live Platform (himastech.com)</span>
+                <span>Visit Live Platform (himastechdigi.com)</span>
                 <ExternalLink size={15} />
               </a>
             </div>

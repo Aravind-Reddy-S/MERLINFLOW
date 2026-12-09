@@ -18,7 +18,8 @@ import {
   ArrowRight, 
   Sparkles,
   Code2,
-  Globe2
+  Globe2,
+  Navigation
 } from "lucide-react";
 
 export default function ProjectsView() {
@@ -30,6 +31,7 @@ export default function ProjectsView() {
     { id: "ecommerce", label: "SaaS & Digital Commerce", icon: ShoppingBag },
     { id: "enterprise", label: "Real Estate CRM Models", icon: Briefcase },
     { id: "real-estate", label: "Performance Marketing & Tech", icon: Building2 },
+    { id: "travel", label: "Travel & Mobility", icon: Navigation },
   ];
 
   const projects = [
@@ -138,8 +140,8 @@ export default function ProjectsView() {
       id: "himastech-growth-proptech",
       title: "HimasTech - Performance Marketing, Training Academy & Enterprise PropTech",
       client: "HimasTech (Synergy with MerlinFlow)",
-      liveUrl: "https://himastech.com",
-      displayUrl: "himastech.com",
+      liveUrl: "https://himastechdigi.com",
+      displayUrl: "himastechdigi.com",
       location: "India & Global",
       category: "real-estate",
       categoryLabel: "Marketing & PropTech",
@@ -168,6 +170,31 @@ export default function ProjectsView() {
         author: "Growth Operations Team",
         role: "Himastech"
       }
+    },
+    {
+      id: "yadadri-tours-and-travels",
+      title: "Yadadri Tours & Travels - Cab Fleet, Airport Transfers & Pilgrimage Tour Platform",
+      client: "Yadadri Tours & Travels",
+      liveUrl: "https://yadadritoursandtravels.com",
+      displayUrl: "yadadritoursandtravels.com",
+      location: "Hyderabad & Telangana",
+      category: "travel",
+      categoryLabel: "Travel & Mobility",
+      badge: "Cab & Tour Booking",
+      featured: true,
+      year: "2025 - 2026",
+      summary: "Digital cab reservation and pilgrimage tour booking platform serving Hyderabad, Yadagirigutta, and pan-India routes with 24/7 RGIA airport transfers, outstation trips, and multi-tier fleet packages.",
+      metrics: [
+        { label: "Airport & Cab Dispatch", value: "24/7" },
+        { label: "Sedan to Tempo Traveller", value: "4 Fleet Tiers" },
+        { label: "Pilgrimage & Holiday", value: "Pan-India" }
+      ],
+      techStack: ["Next.js Architecture", "Cab & Tour Booking Engine", "WhatsApp Instant Quotes", "Tariff & Fleet Matrix", "Route Inquiry Flows"],
+      keyFeatures: [
+        "24/7 RGIA Shamshabad airport transfer, local hourly rental & outstation cab booking",
+        "Structured fleet catalog covering Sedans, Ertiga MUVs, Innova Crysta & Tempo Travellers",
+        "Dedicated pilgrimage & holiday tour packages with instant WhatsApp quote routing"
+      ]
     }
   ];
 

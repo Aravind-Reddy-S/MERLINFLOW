@@ -38,12 +38,22 @@ export default function LogosStrip() {
     {
       name: "HimasTech",
       tagline: "Digital Realty Marketing",
-      domain: "himastech.com",
-      url: "https://himastech.com",
+      domain: "himastechdigi.com",
+      url: "https://himastechdigi.com",
       logo: "/images/logos/himastech.png",
       category: "Growth & PropTech",
       themeColor: "#f59e0b",
       isImage: true
+    },
+    {
+      name: "Yadadri Tours & Travels",
+      tagline: "Cab Fleet & Tour Booking OS",
+      domain: "yadadritoursandtravels.com",
+      url: "https://yadadritoursandtravels.com",
+      badgeText: "YT",
+      category: "Travel & Mobility",
+      themeColor: "#0ea5e9",
+      isImage: false
     }
   ];
 
