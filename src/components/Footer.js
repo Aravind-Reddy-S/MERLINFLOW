@@ -40,8 +40,13 @@ export default function Footer() {
             <p style={{ color: "var(--text-muted)", marginBottom: "1.25rem", marginTop: "-1rem", maxWidth: "400px", lineHeight: "1.6" }}>
               The Operating System for modern Educational Institutions and Enterprises. Unify your workflows, automate complex processes, and unlock unprecedented growth with our state-of-the-art, secure SaaS platform.
             </p>
-            <div style={{ color: "var(--text-muted)", fontSize: "0.88rem", marginBottom: "2rem", lineHeight: "1.6" }}>
-              <p style={{ margin: "0 0 0.35rem 0" }}>📍 Bollepalli, Gudur, Mahabubabad, Telangana, 506134.</p>
+            <div style={{ color: "var(--text-muted)", fontSize: "0.88rem", marginBottom: "2rem", lineHeight: "1.6", maxWidth: "420px" }}>
+              <p style={{ margin: "0 0 0.45rem 0" }}>
+                📍 <strong style={{ color: "var(--text-color)", fontWeight: 600 }}>Operating Address:</strong> H. No. 16-11-207/A/1, Saleem Nagar, Old Malakpet Extension, Near Musarambagh Metro Station, Hyderabad, Telangana, 500036, India.
+              </p>
+              <p style={{ margin: "0 0 0.45rem 0" }}>
+                🏢 <strong style={{ color: "var(--text-color)", fontWeight: 600 }}>Registered Office:</strong> Bollepalli, Gudur, Mahabubabad, Telangana, 506134, India.
+              </p>
               <p style={{ margin: 0 }}>
                 📞 <a href="tel:+918374373753" style={{ color: "var(--text-muted)", textDecoration: "none" }}>+91 83743 73753</a> &nbsp;|&nbsp; <a href="tel:+918247716878" style={{ color: "var(--text-muted)", textDecoration: "none" }}>+91 82477 16878</a>
               </p>

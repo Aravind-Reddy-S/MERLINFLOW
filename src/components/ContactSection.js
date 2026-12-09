@@ -82,9 +82,17 @@ export default function ContactSection() {
               <div className="contact-pill">
                 <div className="pill-header">
                   <div className="pill-icon"><MapPin size={16} color="#4f46e5" /></div>
-                  <span className="pill-label">OUR ADDRESS</span>
+                  <span className="pill-label">OPERATING ADDRESS</span>
                 </div>
-                <span className="pill-value">Bollepalli, Gudur, Mahabubabad, Telangana, 506134.</span>
+                <span className="pill-value">H. No. 16-11-207/A/1, Saleem Nagar, Old Malakpet Extension, Near Musarambagh Metro Station, Hyderabad, Telangana, 500036, India.</span>
+              </div>
+
+              <div className="contact-pill">
+                <div className="pill-header">
+                  <div className="pill-icon"><MapPin size={16} color="#4f46e5" /></div>
+                  <span className="pill-label">REGISTERED OFFICE</span>
+                </div>
+                <span className="pill-value">Bollepalli, Gudur, Mahabubabad, Telangana, 506134, India.</span>
               </div>
             </div>
             

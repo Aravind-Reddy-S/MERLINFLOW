@@ -45,6 +45,7 @@ export default function PrivacyPolicyView() {
             <div className="about-details-box">
               <p><strong>Company Name:</strong> Merlinflow Technologies Private Limited</p>
               <p><strong>Registered Office:</strong> Bollepelli, Gudur, Mahabubabad, Telangana, 506134, India</p>
+              <p><strong>Operating Address:</strong> H. No. 16-11-207/A/1, Saleem Nagar, Old Malakpet Extension, Near Musarambagh Metro Station, Hyderabad, Telangana, 500036, India</p>
               <p><strong>Website:</strong> <a href="https://merlinflow.in" className="policy-link">merlinflow.in</a></p>
               <p><strong>Email:</strong> <a href="mailto:hello@merlinflow.in" className="policy-link">hello@merlinflow.in</a></p>
             </div>
@@ -216,6 +217,10 @@ export default function PrivacyPolicyView() {
               <div className="contact-line">
                 <MapPin size={18} className="contact-icon" />
                 <span><strong>Registered Office:</strong> Bollepelli, Gudur, Mahabubabad, Telangana, 506134, India</span>
+              </div>
+              <div className="contact-line">
+                <MapPin size={18} className="contact-icon" />
+                <span><strong>Operating Address:</strong> H. No. 16-11-207/A/1, Saleem Nagar, Old Malakpet Extension, Near Musarambagh Metro Station, Hyderabad, Telangana, 500036, India</span>
               </div>
               <div className="contact-line">
                 <Globe size={18} className="contact-icon" />
@@ -397,7 +402,7 @@ export default function PrivacyPolicyView() {
 
         .contact-line {
           display: flex;
-          align-items: center;
+          align-items: flex-start;
           gap: 0.75rem;
           color: var(--text-muted);
           font-size: 0.98rem;
@@ -406,6 +411,7 @@ export default function PrivacyPolicyView() {
         .contact-icon {
           color: var(--primary);
           flex-shrink: 0;
+          margin-top: 3px;
         }
 
         @media (max-width: 768px) {
