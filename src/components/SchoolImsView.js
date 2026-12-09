@@ -1414,8 +1414,8 @@ export default function SchoolImsView() {
               <button onClick={scrollToContact} className="btn-white">
                 Book a Live Demo <ArrowRight size={18} />
               </button>
-              <a href="tel:+918374373753" className="btn-outline-white">
-                Call Direct: +91 83743 73753
+              <a href="tel:+918500803031" className="btn-outline-white">
+                Call Direct: +91 85008 03031
               </a>
             </div>
             <p className="cta-footnote">No setup fees • Free staff training & support • Self-serve setup in 24 hours</p>

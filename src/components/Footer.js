@@ -48,7 +48,7 @@ export default function Footer() {
                 🏢 <strong style={{ color: "var(--text-color)", fontWeight: 600 }}>Registered Office:</strong> Bollepalli, Gudur, Mahabubabad, Telangana, 506134, India.
               </p>
               <p style={{ margin: 0 }}>
-                📞 <a href="tel:+918374373753" style={{ color: "var(--text-muted)", textDecoration: "none" }}>+91 83743 73753</a> &nbsp;|&nbsp; <a href="tel:+918247716878" style={{ color: "var(--text-muted)", textDecoration: "none" }}>+91 82477 16878</a>
+                📞 <a href="tel:+918500803031" style={{ color: "var(--text-muted)", textDecoration: "none" }}>+91 85008 03031</a>
               </p>
             </div>
           </div>

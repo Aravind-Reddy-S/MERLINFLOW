@@ -1538,8 +1538,8 @@ export default function MedicalErpView() {
                 <button onClick={scrollToContact} className="btn-white">
                   Schedule Free Walkthrough <ArrowRight size={16} />
                 </button>
-                <a href="tel:+918374373753" className="btn-call-outline">
-                  <Phone size={16} /> Call +91 83743 73753
+                <a href="tel:+918500803031" className="btn-call-outline">
+                  <Phone size={16} /> Call +91 85008 03031
                 </a>
               </div>
             </div>

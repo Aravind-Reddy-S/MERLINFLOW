@@ -212,7 +212,7 @@ export default function PrivacyPolicyView() {
               </div>
               <div className="contact-line">
                 <Phone size={18} className="contact-icon" />
-                <span><strong>Phone:</strong> <a href="tel:+918374373753" className="policy-link">+91 83743 73753</a> / <a href="tel:+918247716878" className="policy-link">+91 82477 16878</a></span>
+                <span><strong>Phone:</strong> <a href="tel:+918500803031" className="policy-link">+91 85008 03031</a></span>
               </div>
               <div className="contact-line">
                 <MapPin size={18} className="contact-icon" />

@@ -66,8 +66,7 @@ export default function ContactSection() {
                   <span className="pill-label">CALL OR WHATSAPP</span>
                 </div>
                 <div className="pill-phones-stack" style={{ display: "flex", flexDirection: "column", gap: "0.25rem" }}>
-                  <a href="tel:+918374373753" className="pill-value">+91 83743 73753</a>
-                  <a href="tel:+918247716878" className="pill-value">+91 82477 16878</a>
+                  <a href="tel:+918500803031" className="pill-value">+91 85008 03031</a>
                 </div>
               </div>
               

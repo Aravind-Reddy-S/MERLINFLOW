@@ -91,7 +91,7 @@ export default function ChatbotWidget() {
         ...prev,
         {
           role: 'assistant',
-          content: "I ran into a temporary connection issue. You can reach our team directly at **+91 83743 73753** / **+91 82477 16878** or **hello@merlinflow.in** for immediate assistance!",
+          content: "I ran into a temporary connection issue. You can reach our team directly at **+91 85008 03031** or **hello@merlinflow.in** for immediate assistance!",
           suggestions: [
             "📅 How can I book a live demo?",
             "🏢 Show Real Estate CRM features",
@@ -427,12 +427,8 @@ export default function ChatbotWidget() {
 
               <div className="chat-footer-note">
                 <span>Support: </span>
-                <a href="tel:+918374373753" className="text-emerald-400 hover:underline font-medium">
-                  +91 83743 73753
-                </a>
-                <span> • </span>
-                <a href="tel:+918247716878" className="text-emerald-400 hover:underline font-medium">
-                  +91 82477 16878
+                <a href="tel:+918500803031" className="text-emerald-400 hover:underline font-medium">
+                  +91 85008 03031
                 </a>
               </div>
             </div>

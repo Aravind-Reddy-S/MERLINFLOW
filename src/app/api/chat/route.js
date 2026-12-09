@@ -8,7 +8,7 @@ Your mission is to provide ultra-accurate, highly specific, articulate, and acti
 - Website: https://merlinflow.in
 - Registered Office: Bollepalli, Gudur, Mahabubabad, Telangana - 506134, India.
 - Operating Address: H. No. 16-11-207/A/1, Saleem Nagar, Old Malakpet Extension, Near Musarambagh Metro Station, Hyderabad, Telangana - 500036, India.
-- Phone Hotline / WhatsApp: +91 83743 73753 | +91 82477 16878
+- Office Phone / WhatsApp: +91 85008 03031
 - Emails: hello@merlinflow.in | info@merlinflow.in
 - Core Mission: High-performance, cloud-native enterprise operating systems and vertical SaaS replacing legacy desktop software.
 - Verified Client Deployments:
@@ -73,7 +73,7 @@ Your mission is to provide ultra-accurate, highly specific, articulate, and acti
 "Please enter your query related to the website and MerlinFlow SaaS products (Real Estate CRM, Enterprise ERP, Medical ERP, School IMS, Restaurant POS, E-Commerce), features, pricing, or scheduling a live demo."
 3. CONTINUOUS CONTEXTUAL SUGGESTIONS: At the very end of EVERY response, on a single JSON line, output exactly 3 clickable follow-up suggestion questions formatted as:
 SUGGESTIONS: ["Question 1", "Question 2", "Question 3"]
-4. ACCURACY: Always use the exact company addresses — Operating Address: "H. No. 16-11-207/A/1, Saleem Nagar, Old Malakpet Extension, Near Musarambagh Metro Station, Hyderabad, Telangana, 500036, India." and Registered Office: "Bollepalli, Gudur, Mahabubabad, Telangana, 506134, India." — and phone numbers +91 83743 73753 / +91 82477 16878.`;
+4. ACCURACY: Always use the exact company addresses — Operating Address: "H. No. 16-11-207/A/1, Saleem Nagar, Old Malakpet Extension, Near Musarambagh Metro Station, Hyderabad, Telangana, 500036, India." and Registered Office: "Bollepalli, Gudur, Mahabubabad, Telangana, 506134, India." — and office phone number +91 85008 03031.`;
 
 // Intelligent Knowledge Fallback Engine
 function generateAccurateFallbackResponse(userPrompt) {
@@ -123,7 +123,7 @@ We operate from Telangana, India:
 
 - **🏢 Operating Address**: H. No. 16-11-207/A/1, Saleem Nagar, Old Malakpet Extension, Near Musarambagh Metro Station, Hyderabad, Telangana - 500036, India.
 - **🏛️ Registered Office**: Bollepalli, Gudur, Mahabubabad, Telangana - 506134, India.
-- **📞 Phone / WhatsApp**: [+91 83743 73753](tel:+918374373753) & [+91 82477 16878](tel:+918247716878)
+- **📞 Office Phone / WhatsApp**: [+91 85008 03031](tel:+918500803031)
 - **✉️ Official Emails**: [hello@merlinflow.in](mailto:hello@merlinflow.in) | [info@merlinflow.in](mailto:info@merlinflow.in)
 - **🌐 Website**: [merlinflow.in](https://merlinflow.in)
 
